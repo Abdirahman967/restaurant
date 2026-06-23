@@ -1,0 +1,196 @@
+:root {
+  --green: #2d6a4f;
+  --green-dark: #1b4332;
+  --gold: #d4a017;
+  --cream: #fdf8f0;
+  --muted: #6b7280;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--green-dark) !important;
+}
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff !important;
+}
+.nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: var(--gold) !important;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1920&q=80")
+    center/cover no-repeat;
+  position: relative;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(27, 67, 50, 0.75);
+}
+.hero-tag {
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: var(--gold);
+}
+.hero-title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 700;
+}
+.hero-sub {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  max-width: 500px;
+  margin: 0 auto 2rem;
+}
+.text-gold {
+  color: var(--gold);
+}
+
+/* Button */
+.btn-gold {
+  background-color: var(--gold);
+  color: var(--green-dark);
+  font-weight: 600;
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 2rem;
+}
+.btn-gold:hover {
+  background-color: #b8890f;
+  color: #fff;
+}
+
+/* Sections */
+.section-tag {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  color: var(--green);
+  font-weight: 600;
+}
+.section-title {
+  font-weight: 700;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+.category-label {
+  color: var(--green);
+  border-left: 4px solid var(--gold);
+  padding-left: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Menu Cards */
+.menu-card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease;
+}
+.menu-card:hover {
+  transform: translateY(-6px);
+}
+.menu-img {
+  height: 200px;
+  object-fit: cover;
+}
+.price-badge {
+  background-color: var(--green);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+}
+
+/* About */
+.about-section {
+  background-color: var(--cream);
+}
+.about-img {
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+.stat-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+.stat-number {
+  color: var(--green);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0;
+}
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Contact */
+.contact-info-box {
+  background: #f0f7f4;
+  border-radius: 14px;
+  padding: 2rem;
+}
+.contact-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.contact-item i {
+  font-size: 1.3rem;
+  color: var(--green);
+  margin-top: 0.1rem;
+}
+.contact-item p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 0.92rem;
+}
+.form-control:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 0.2rem rgba(45, 106, 79, 0.15);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--green-dark);
+  color: #fff;
+}
+.footer-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.footer-icon {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 1.3rem;
+  margin: 0 0.6rem;
+}
+.footer-icon:hover {
+  color: var(--gold);
+}
+.footer-copy {
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
